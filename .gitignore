@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Local data and recordings
+*.db
+*.sqlite
+*.sqlite3
+data/
+recordings/
+
+# Node
+node_modules/
+
+# Local-only working files
+internal/
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
